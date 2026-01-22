@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
